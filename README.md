@@ -1,4 +1,3 @@
-# dio-agent
 
 # DIO Agent - Especialização em Cibersegurança (AppSec)
 
